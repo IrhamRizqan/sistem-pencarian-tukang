@@ -21,14 +21,14 @@
                     <div class="grid grid-cols-2 gap-3">
                         <label class="cursor-pointer">
                             <input type="radio" name="peran" value="konsumen" class="peer sr-only" {{ $peranLama === 'konsumen' ? 'checked' : '' }}>
-                            <div class="rounded-xl border border-slate-200 p-3 text-center transition peer-checked:border-indigo-600 peer-checked:bg-indigo-50/70 peer-checked:ring-1 peer-checked:ring-indigo-600">
+                            <div class="rounded-xl border border-slate-200 p-3 text-center transition peer-checked:border-blue-700 peer-checked:bg-blue-50/70 peer-checked:ring-1 peer-checked:ring-blue-700">
                                 <span class="block text-sm font-semibold text-slate-900">Konsumen</span>
                                 <span class="block text-xs text-slate-500 mt-0.5">Cari & pesan tukang</span>
                             </div>
                         </label>
                         <label class="cursor-pointer">
                             <input type="radio" name="peran" value="tukang" class="peer sr-only" {{ $peranLama === 'tukang' ? 'checked' : '' }}>
-                            <div class="rounded-xl border border-slate-200 p-3 text-center transition peer-checked:border-indigo-600 peer-checked:bg-indigo-50/70 peer-checked:ring-1 peer-checked:ring-indigo-600">
+                            <div class="rounded-xl border border-slate-200 p-3 text-center transition peer-checked:border-blue-700 peer-checked:bg-blue-50/70 peer-checked:ring-1 peer-checked:ring-blue-700">
                                 <span class="block text-sm font-semibold text-slate-900">Tukang</span>
                                 <span class="block text-xs text-slate-500 mt-0.5">Kelola profil & jasa</span>
                             </div>
@@ -48,7 +48,7 @@
                         value="{{ old('username') }}"
                         required
                         autocomplete="username"
-                        class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 shadow-2xs focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-600/20"
+                        class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 shadow-2xs focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
                         placeholder="Masukkan username"
                     >
                     @error('username')
@@ -64,7 +64,7 @@
                         type="password"
                         required
                         autocomplete="current-password"
-                        class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 shadow-2xs focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-600/20"
+                        class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 shadow-2xs focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
                         placeholder="Masukkan password"
                     >
                     @error('password')
@@ -73,7 +73,7 @@
                 </div>
 
                 <div class="pt-1 flex flex-col sm:flex-row gap-2.5">
-                    <button type="submit" class="w-full sm:flex-1 rounded-lg bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white shadow-xs hover:bg-indigo-700 transition cursor-pointer">
+                    <button type="submit" class="w-full sm:flex-1 min-h-11 rounded-lg bg-orange-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-orange-700 transition">
                         Masuk
                     </button>
                     <a href="{{ route('beranda') }}" class="w-full sm:w-auto text-center rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-medium text-slate-700 hover:bg-slate-50 transition">
@@ -85,9 +85,9 @@
             <div class="mt-6 border-t border-slate-200 pt-5 text-center text-xs text-slate-600 space-y-1.5">
                 <p>Belum punya akun?</p>
                 <div class="flex items-center justify-center gap-4 font-medium">
-                    <a href="{{ route('register.konsumen') }}" class="text-indigo-600 hover:underline">Daftar Konsumen</a>
+                    <a href="{{ route('register.konsumen') }}" class="text-blue-700 hover:underline">Daftar Konsumen</a>
                     <span class="text-slate-300">|</span>
-                    <a href="{{ route('register.tukang') }}" class="text-indigo-600 hover:underline">Daftar Tukang</a>
+                    <a href="{{ route('register.tukang') }}" class="text-blue-700 hover:underline">Daftar Tukang</a>
                 </div>
             </div>
         </div>

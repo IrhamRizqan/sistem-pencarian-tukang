@@ -33,7 +33,7 @@
                             type="text"
                             value="{{ old('nama', $tukang->nama) }}"
                             required
-                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-600/20"
+                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
                         >
                         @error('nama')
                             <p class="mt-1 text-xs text-rose-600">{{ $message }}</p>
@@ -58,7 +58,7 @@
                             id="spesialisasi"
                             name="spesialisasi"
                             required
-                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-600/20"
+                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
                         >
                             @foreach ($daftarSpesialisasi as $item)
                                 <option value="{{ $item }}" {{ $spesialisasiLama === $item ? 'selected' : '' }}>{{ $item }}</option>
@@ -71,7 +71,7 @@
                                 name="spesialisasi_lainnya"
                                 type="text"
                                 value="{{ old('spesialisasi_lainnya', $spesialisasiLainnyaTerpilih ? $spesialisasiLama : '') }}"
-                                class="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-600/20"
+                                class="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
                                 placeholder="Tulis spesialisasi"
                             >
                         </div>
@@ -90,7 +90,7 @@
                             max="70"
                             value="{{ old('pengalaman_tahun', $tukang->pengalaman_tahun) }}"
                             required
-                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-600/20"
+                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
                         >
                         @error('pengalaman_tahun')
                             <p class="mt-1 text-xs text-rose-600">{{ $message }}</p>
@@ -108,7 +108,7 @@
                             inputmode="numeric"
                             value="{{ old('harga_min', $tukang->harga_min) }}"
                             required
-                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-600/20"
+                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
                         >
                         @error('harga_min')
                             <p class="mt-1 text-xs text-rose-600">{{ $message }}</p>
@@ -124,7 +124,7 @@
                             inputmode="numeric"
                             value="{{ old('harga_max', $tukang->harga_max) }}"
                             required
-                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-600/20"
+                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
                         >
                         @error('harga_max')
                             <p class="mt-1 text-xs text-rose-600">{{ $message }}</p>
@@ -139,7 +139,7 @@
                             id="kota_kecamatan"
                             name="kota_kecamatan"
                             required
-                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-600/20"
+                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
                         >
                             @foreach ($daftarKotaKecamatan as $lokasi)
                                 <option value="{{ $lokasi }}" {{ $kotaLama === $lokasi ? 'selected' : '' }}>{{ $lokasi }}</option>
@@ -152,7 +152,7 @@
                                 name="kota_kecamatan_lainnya"
                                 type="text"
                                 value="{{ old('kota_kecamatan_lainnya', $kotaLainnyaTerpilih ? $kotaLama : '') }}"
-                                class="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-600/20"
+                                class="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
                                 placeholder="Tulis kota/kecamatan"
                             >
                         </div>
@@ -169,7 +169,7 @@
                             type="text"
                             value="{{ old('kontak', $tukang->kontak) }}"
                             required
-                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-600/20"
+                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
                         >
                         @error('kontak')
                             <p class="mt-1 text-xs text-rose-600">{{ $message }}</p>
@@ -184,7 +184,7 @@
                         name="alamat"
                         rows="2"
                         required
-                        class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-600/20"
+                        class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
                     >{{ old('alamat', $tukang->alamat) }}</textarea>
                     @error('alamat')
                         <p class="mt-1 text-xs text-rose-600">{{ $message }}</p>
@@ -200,7 +200,7 @@
                                 id="password"
                                 name="password"
                                 type="password"
-                                class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-600/20"
+                                class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
                                 placeholder="Minimal 6 karakter"
                             >
                             @error('password')
@@ -214,7 +214,7 @@
                                 id="password_confirmation"
                                 name="password_confirmation"
                                 type="password"
-                                class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-600/20"
+                                class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
                                 placeholder="Ulangi password baru"
                             >
                         </div>
@@ -222,7 +222,7 @@
                 </div>
 
                 <div class="pt-3 flex flex-col sm:flex-row gap-2.5">
-                    <button type="submit" class="w-full sm:flex-1 rounded-lg bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white shadow-xs hover:bg-indigo-700 transition cursor-pointer">
+                    <button type="submit" class="w-full sm:flex-1 min-h-11 rounded-lg bg-orange-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-orange-700 transition">
                         Simpan Perubahan
                     </button>
                     <a href="{{ route('tukang.dashboard') }}" class="w-full sm:w-auto text-center rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-medium text-slate-700 hover:bg-slate-50 transition">

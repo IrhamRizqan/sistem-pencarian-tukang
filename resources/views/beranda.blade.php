@@ -19,7 +19,7 @@
                 </p>
             </div>
 
-            <form method="GET" action="{{ route('beranda') }}" class="mt-6 rounded-2xl border border-slate-200 bg-slate-50/70 p-4 sm:p-5 space-y-4">
+            <form method="GET" action="{{ route('beranda') }}" class="mt-6 rounded-2xl border border-slate-200 bg-slate-100/80 p-4 sm:p-5 space-y-4">
                 <div class="grid grid-cols-1 md:grid-cols-12 gap-3">
                     <div class="md:col-span-5">
                         <label for="q" class="block text-xs font-semibold uppercase tracking-wide text-slate-600">Kata Kunci</label>
@@ -29,7 +29,7 @@
                             type="text"
                             value="{{ $filter['q'] ?? '' }}"
                             placeholder="Nama tukang atau spesialisasi..."
-                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-600/20"
+                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
                         >
                     </div>
 
@@ -38,7 +38,7 @@
                         <select
                             id="spesialisasi"
                             name="spesialisasi"
-                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-600/20"
+                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
                         >
                             <option value="">Semua Spesialisasi</option>
                             @foreach ($opsiSpesialisasi as $item)
@@ -54,7 +54,7 @@
                         <select
                             id="kota_kecamatan"
                             name="kota_kecamatan"
-                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-600/20"
+                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
                         >
                             <option value="">Semua Lokasi</option>
                             @foreach ($opsiKotaKecamatan as $lokasi)
@@ -76,7 +76,7 @@
                             inputmode="numeric"
                             value="{{ $filter['harga_min'] ?? '' }}"
                             placeholder="Contoh: 100.000"
-                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-600/20"
+                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
                         >
                     </div>
 
@@ -89,7 +89,7 @@
                             inputmode="numeric"
                             value="{{ $filter['harga_max'] ?? '' }}"
                             placeholder="Contoh: 500.000"
-                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-600/20"
+                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
                         >
                     </div>
 
@@ -98,7 +98,7 @@
                         <select
                             id="rating_min"
                             name="rating_min"
-                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-600/20"
+                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
                         >
                             <option value="">Semua Rating</option>
                             @foreach (['4.5' => '4.5+ Bintang', '4' => '4.0+ Bintang', '3' => '3.0+ Bintang', '2' => '2.0+ Bintang', '1' => '1.0+ Bintang'] as $nilai => $label)
@@ -110,7 +110,7 @@
                     </div>
 
                     <div class="md:col-span-3 flex gap-2">
-                        <button type="submit" class="flex-1 min-h-11 inline-flex items-center justify-center rounded-lg bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-indigo-700 transition">
+                        <button type="submit" class="flex-1 min-h-11 inline-flex items-center justify-center rounded-lg bg-orange-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-orange-700 transition">
                             Cari Tukang
                         </button>
                         @if ($adaFilterAktif)
@@ -147,7 +147,7 @@
                     Coba ubah kata kunci, perluas rentang tarif, pilih lokasi lain, atau reset semua filter pencarian.
                 </p>
                 <div class="mt-5">
-                    <a href="{{ route('beranda') }}" class="min-h-11 inline-flex items-center justify-center rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-700 transition">
+                    <a href="{{ route('beranda') }}" class="min-h-11 inline-flex items-center justify-center rounded-lg bg-orange-600 px-4 py-2 text-sm font-semibold text-white hover:bg-orange-700 transition">
                         Reset Filter Pencarian
                     </a>
                 </div>
@@ -155,15 +155,15 @@
         @else
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
                 @foreach ($daftarTukang as $tukang)
-                    <article class="min-w-0 flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 hover:border-indigo-300 transition">
+                    <article class="min-w-0 flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 hover:border-blue-700/40 transition">
                         <div>
                             <div class="flex items-start justify-between gap-2">
                                 <div class="min-w-0">
-                                    <span class="inline-flex items-center rounded-full bg-indigo-50 px-2.5 py-0.5 text-xs font-semibold text-indigo-700">
+                                    <span class="inline-flex items-center rounded-md bg-slate-100 px-2.5 py-0.5 text-xs font-semibold text-slate-700">
                                         {{ $tukang->spesialisasi }}
                                     </span>
                                     <h3 class="mt-2 text-lg font-bold text-slate-900 break-words">
-                                        <a href="{{ route('tukang.show', $tukang) }}" class="hover:text-indigo-600 transition">
+                                        <a href="{{ route('tukang.show', $tukang) }}" class="hover:text-blue-700 transition">
                                             {{ $tukang->nama }}
                                         </a>
                                     </h3>
@@ -208,7 +208,7 @@
                                     Rp {{ number_format($tukang->harga_min, 0, ',', '.') }} – Rp {{ number_format($tukang->harga_max, 0, ',', '.') }}
                                 </p>
                             </div>
-                            <a href="{{ route('tukang.show', $tukang) }}" class="min-h-11 inline-flex items-center justify-center rounded-lg border border-indigo-600 px-3.5 py-2 text-xs font-semibold text-indigo-600 hover:bg-indigo-600 hover:text-white transition shrink-0">
+                            <a href="{{ route('tukang.show', $tukang) }}" class="min-h-11 inline-flex items-center justify-center rounded-lg bg-orange-600 px-4 py-2 text-xs font-semibold text-white hover:bg-orange-700 transition shrink-0">
                                 Lihat Profil
                             </a>
                         </div>

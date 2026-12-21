@@ -28,7 +28,7 @@
                 <h2 class="text-base font-bold text-slate-900">Belum ada pesanan</h2>
                 <p class="mt-1.5 text-sm text-slate-600">Cari tukang yang sesuai kebutuhan Anda lalu kirim pesanan pertama Anda.</p>
                 <div class="mt-5">
-                    <a href="{{ route('beranda') }}" class="inline-flex items-center justify-center rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-700 transition">
+                    <a href="{{ route('beranda') }}" class="min-h-11 inline-flex items-center justify-center rounded-lg bg-orange-600 px-4 py-2 text-sm font-semibold text-white hover:bg-orange-700 transition">
                         Cari Tukang Sekarang
                     </a>
                 </div>
@@ -48,7 +48,7 @@
                                     </time>
                                 </div>
                                 <h2 class="mt-2 text-lg font-bold text-slate-900">
-                                    <a href="{{ route('tukang.show', $pesanan->tukang_id) }}" class="hover:text-indigo-600 transition">
+                                    <a href="{{ route('tukang.show', $pesanan->tukang_id) }}" class="hover:text-blue-700 transition">
                                         {{ $pesanan->tukang?->nama ?? 'Tukang' }}
                                     </a>
                                 </h2>
@@ -107,7 +107,7 @@
                                                 id="komentar_{{ $pesanan->id }}"
                                                 name="komentar"
                                                 rows="2"
-                                                class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-600/20"
+                                                class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
                                                 placeholder="Bagikan pengalaman Anda menggunakan jasa tukang ini..."
                                             >{{ old('komentar') }}</textarea>
                                             @error('komentar')
@@ -116,7 +116,7 @@
                                         </div>
 
                                         <div class="flex justify-end">
-                                            <button type="submit" class="min-h-11 rounded-lg bg-indigo-600 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-700 transition">
+                                            <button type="submit" class="min-h-11 rounded-lg bg-orange-600 px-4 py-2 text-xs font-semibold text-white hover:bg-orange-700 transition">
                                                 Kirim Ulasan
                                             </button>
                                         </div>

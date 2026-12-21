@@ -6,7 +6,7 @@
     <title>@yield('judul', 'Sistem Pencarian Tukang')</title>
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
-<body class="min-h-screen flex flex-col bg-slate-50 text-slate-800 antialiased overflow-x-hidden">
+<body class="min-h-screen flex flex-col bg-slate-100 text-slate-800 antialiased overflow-x-hidden">
     @php
         $tukangAktif = auth('tukang')->user();
         $konsumenAktif = auth('konsumen')->user();
@@ -17,7 +17,7 @@
         <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
             <div class="flex h-16 items-center justify-between gap-4">
                 <a href="{{ route('beranda') }}" class="flex items-center gap-2.5 text-slate-900 font-bold text-lg tracking-tight">
-                    <span class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-indigo-600 text-white" aria-hidden="true">
+                    <span class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-blue-700 text-white" aria-hidden="true">
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17 17.25 21A2.652 2.652 0 0 0 21 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 1 1-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 0 0 4.486-6.336l-3.276 3.277a3.004 3.004 0 0 1-2.25-2.25l3.276-3.276a4.5 4.5 0 0 0-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085" />
                         </svg>
@@ -26,13 +26,13 @@
                 </a>
 
                 <nav aria-label="Navigasi Utama" class="hidden md:flex items-center gap-6 text-sm font-medium">
-                    <a href="{{ route('beranda') }}" class="text-slate-600 hover:text-indigo-600 transition">Beranda</a>
+                    <a href="{{ route('beranda') }}" class="text-slate-600 hover:text-blue-700 transition">Beranda</a>
                     @if ($konsumenAktif)
-                        <a href="{{ route('pesanan.index') }}" class="text-slate-600 hover:text-indigo-600 transition">Pesanan Saya</a>
+                        <a href="{{ route('pesanan.index') }}" class="text-slate-600 hover:text-blue-700 transition">Pesanan Saya</a>
                     @endif
                     @if ($tukangAktif)
-                        <a href="{{ route('tukang.dashboard') }}" class="text-slate-600 hover:text-indigo-600 transition">Dashboard Tukang</a>
-                        <a href="{{ route('tukang.profil.edit') }}" class="text-slate-600 hover:text-indigo-600 transition">Edit Profil</a>
+                        <a href="{{ route('tukang.dashboard') }}" class="text-slate-600 hover:text-blue-700 transition">Dashboard Tukang</a>
+                        <a href="{{ route('tukang.profil.edit') }}" class="text-slate-600 hover:text-blue-700 transition">Edit Profil</a>
                     @endif
                 </nav>
 
@@ -42,7 +42,7 @@
                             <span class="font-medium text-slate-800">
                                 {{ $tukangAktif?->nama ?? $konsumenAktif?->nama }}
                             </span>
-                            <span class="inline-flex items-center rounded-full px-2 py-0.5 text-xs font-semibold {{ $tukangAktif ? 'bg-amber-100 text-amber-800' : 'bg-indigo-100 text-indigo-700' }}">
+                            <span class="inline-flex items-center rounded-full px-2 py-0.5 text-xs font-semibold {{ $tukangAktif ? 'bg-amber-100 text-amber-800' : 'bg-blue-50 text-blue-700' }}">
                                 {{ $tukangAktif ? 'Tukang' : 'Konsumen' }}
                             </span>
                         </div>
@@ -56,10 +56,10 @@
                         <a href="{{ route('login') }}" class="inline-flex items-center justify-center rounded-lg px-3.5 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 transition">
                             Masuk
                         </a>
-                        <a href="{{ route('register.konsumen') }}" class="inline-flex items-center justify-center rounded-lg border border-indigo-600 px-3.5 py-2 text-sm font-medium text-indigo-600 hover:bg-indigo-50 transition">
+                        <a href="{{ route('register.konsumen') }}" class="inline-flex items-center justify-center rounded-lg border border-blue-700 px-3.5 py-2 text-sm font-medium text-blue-700 hover:bg-blue-50 transition">
                             Daftar Konsumen
                         </a>
-                        <a href="{{ route('register.tukang') }}" class="inline-flex items-center justify-center rounded-lg bg-indigo-600 px-3.5 py-2 text-sm font-medium text-white hover:bg-indigo-700 transition">
+                        <a href="{{ route('register.tukang') }}" class="inline-flex items-center justify-center rounded-lg bg-orange-600 px-3.5 py-2 text-sm font-medium text-white hover:bg-orange-700 transition">
                             Daftar Tukang
                         </a>
                     @endif
@@ -70,7 +70,7 @@
                     id="nav-toggle-btn"
                     aria-expanded="false"
                     aria-controls="mobile-menu"
-                    class="md:hidden inline-flex min-h-11 min-w-11 items-center justify-center gap-1.5 rounded-lg px-3 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                    class="md:hidden inline-flex min-h-11 min-w-11 items-center justify-center gap-1.5 rounded-lg px-3 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-700"
                 >
                     <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
@@ -118,10 +118,10 @@
                     <a href="{{ route('login') }}" class="w-full min-h-11 inline-flex items-center justify-center rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-medium text-slate-700 hover:bg-slate-50">
                         Masuk
                     </a>
-                    <a href="{{ route('register.konsumen') }}" class="w-full min-h-11 inline-flex items-center justify-center rounded-lg border border-indigo-600 px-4 py-2.5 text-sm font-medium text-indigo-600 hover:bg-indigo-50">
+                    <a href="{{ route('register.konsumen') }}" class="w-full min-h-11 inline-flex items-center justify-center rounded-lg border border-blue-700 px-4 py-2.5 text-sm font-medium text-blue-700 hover:bg-blue-50">
                         Daftar Konsumen
                     </a>
-                    <a href="{{ route('register.tukang') }}" class="w-full min-h-11 inline-flex items-center justify-center rounded-lg bg-indigo-600 px-4 py-2.5 text-sm font-medium text-white hover:bg-indigo-700">
+                    <a href="{{ route('register.tukang') }}" class="w-full min-h-11 inline-flex items-center justify-center rounded-lg bg-orange-600 px-4 py-2.5 text-sm font-medium text-white hover:bg-orange-700">
                         Daftar Tukang
                     </a>
                 </div>
