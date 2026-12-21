@@ -129,29 +129,49 @@
         </nav>
     </header>
 
+    @if (session('sukses') || session('error'))
+        <div id="toast-container" aria-live="polite" class="fixed top-20 right-4 left-4 sm:left-auto sm:w-96 z-50 space-y-2.5 pointer-events-none">
+            @if (session('sukses'))
+                <div data-toast role="status" class="pointer-events-auto flex items-start gap-3 rounded-xl border border-emerald-200 bg-white p-4 shadow-lg transition-all duration-300">
+                    <span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-emerald-100 text-emerald-700" aria-hidden="true">
+                        <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                        </svg>
+                    </span>
+                    <div class="min-w-0 flex-1">
+                        <p class="text-sm font-semibold text-slate-900">Berhasil</p>
+                        <p class="mt-0.5 text-sm text-slate-600">{{ session('sukses') }}</p>
+                    </div>
+                    <button type="button" data-toast-close aria-label="Tutup notifikasi" class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-slate-400 hover:bg-slate-100 hover:text-slate-700 transition">
+                        <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+            @endif
+
+            @if (session('error'))
+                <div data-toast role="status" class="pointer-events-auto flex items-start gap-3 rounded-xl border border-rose-200 bg-white p-4 shadow-lg transition-all duration-300">
+                    <span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-rose-100 text-rose-700" aria-hidden="true">
+                        <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m9-.75a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9 3.75h.008v.008H12v-.008Z" />
+                        </svg>
+                    </span>
+                    <div class="min-w-0 flex-1">
+                        <p class="text-sm font-semibold text-slate-900">Gagal</p>
+                        <p class="mt-0.5 text-sm text-slate-600">{{ session('error') }}</p>
+                    </div>
+                    <button type="button" data-toast-close aria-label="Tutup notifikasi" class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-slate-400 hover:bg-slate-100 hover:text-slate-700 transition">
+                        <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+            @endif
+        </div>
+    @endif
+
     <main class="flex-1">
-        @if (session('sukses'))
-            <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 pt-6">
-                <div role="alert" class="flex items-center gap-3 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm text-emerald-800">
-                    <svg class="h-5 w-5 shrink-0 text-emerald-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
-                    </svg>
-                    <span>{{ session('sukses') }}</span>
-                </div>
-            </div>
-        @endif
-
-        @if (session('error'))
-            <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 pt-6">
-                <div role="alert" class="flex items-center gap-3 rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800">
-                    <svg class="h-5 w-5 shrink-0 text-rose-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m9-.75a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9 3.75h.008v.008H12v-.008Z" />
-                    </svg>
-                    <span>{{ session('error') }}</span>
-                </div>
-            </div>
-        @endif
-
         @yield('konten')
     </main>
 
@@ -182,6 +202,18 @@
                     setMenuTerbuka(false);
                     toggleBtn.focus();
                 }
+            });
+        })();
+
+        (function () {
+            document.querySelectorAll('[data-toast]').forEach((toast) => {
+                const tutup = () => {
+                    toast.classList.add('opacity-0', 'translate-y-2');
+                    setTimeout(() => toast.remove(), 300);
+                };
+
+                toast.querySelector('[data-toast-close]')?.addEventListener('click', tutup);
+                setTimeout(tutup, 5000);
             });
         })();
     </script>
