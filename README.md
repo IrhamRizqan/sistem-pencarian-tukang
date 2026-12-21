@@ -27,7 +27,7 @@ Aplikasi web untuk mempertemukan konsumen dengan tukang berdasarkan keahlian, ki
    ```
 
 2. Salin file `.env` dan buat application key:
-   ```bash
+```bash
    cp .env.example .env
    php artisan key:generate
    ```
