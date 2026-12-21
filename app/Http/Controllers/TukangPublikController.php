@@ -18,10 +18,10 @@ class TukangPublikController extends Controller
         $query = Tukang::query()->withCount('penilaian');
 
         if (! empty($filter['q'])) {
-            $kataKunci = trim($filter['q']);
+            $kataKunci = '%' . mb_strtolower(trim($filter['q'])) . '%';
             $query->where(function ($subQuery) use ($kataKunci) {
-                $subQuery->where('nama', 'like', "%{$kataKunci}%")
-                    ->orWhere('spesialisasi', 'like', "%{$kataKunci}%");
+                $subQuery->whereRaw('LOWER(nama) LIKE ?', [$kataKunci])
+                    ->orWhereRaw('LOWER(spesialisasi) LIKE ?', [$kataKunci]);
             });
         }
 
