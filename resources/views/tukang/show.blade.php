@@ -5,7 +5,7 @@
 @section('konten')
     <div class="mx-auto max-w-4xl px-4 py-8 sm:px-6 lg:px-8 space-y-6">
         <div>
-            <a href="{{ route('beranda') }}" class="inline-flex min-h-11 items-center gap-1.5 text-sm font-medium text-slate-600 hover:text-blue-700 transition">
+            <a href="{{ route('beranda') }}" class="inline-flex min-h-11 items-center gap-1.5 text-sm font-medium text-slate-600 hover:text-orange-600 transition">
                 <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18" />
                 </svg>
@@ -69,14 +69,14 @@
                     <a href="#form-pesanan" class="min-h-11 inline-flex items-center justify-center rounded-lg bg-orange-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-orange-700 transition">
                         Buat Pesanan
                     </a>
-                    <a href="#ulasan" class="min-h-11 inline-flex items-center justify-center rounded-lg border border-blue-700 px-4 py-2.5 text-sm font-semibold text-blue-700 hover:bg-blue-50 transition">
+                    <a href="#ulasan" class="min-h-11 inline-flex items-center justify-center rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-100 transition">
                         Beri Penilaian
                     </a>
                 @elseif (! auth('tukang')->check())
                     <a href="{{ route('login') }}" class="min-h-11 inline-flex items-center justify-center rounded-lg bg-orange-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-orange-700 transition">
                         Masuk untuk Memesan
                     </a>
-                    <a href="{{ route('tukang.ulasan.redirect', $tukang) }}" class="min-h-11 inline-flex items-center justify-center rounded-lg border border-blue-700 px-4 py-2.5 text-sm font-semibold text-blue-700 hover:bg-blue-50 transition">
+                    <a href="{{ route('tukang.ulasan.redirect', $tukang) }}" class="min-h-11 inline-flex items-center justify-center rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-100 transition">
                         Beri Penilaian
                     </a>
                 @endif
@@ -99,7 +99,7 @@
                             name="deskripsi"
                             rows="3"
                             required
-                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
+                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-600/20"
                             placeholder="Contoh: Perlu perbaikan instalasi stop kontak ruang tamu dan cek MCB..."
                         >{{ old('deskripsi') }}</textarea>
                         @error('deskripsi')
@@ -124,7 +124,7 @@
             </div>
 
             @if ($pesananBelumDiulas)
-                <form method="POST" action="{{ route('penilaian.store', $pesananBelumDiulas) }}" class="mt-5 rounded-xl border border-blue-200 bg-blue-50/40 p-4 sm:p-5 space-y-3">
+                <form method="POST" action="{{ route('penilaian.store', $pesananBelumDiulas) }}" class="mt-5 rounded-xl border border-orange-200 bg-orange-50/50 p-4 sm:p-5 space-y-3">
                     @csrf
                     <p class="text-sm font-bold text-slate-900">Beri Penilaian untuk Pesanan Selesai Anda</p>
                     <p class="text-xs text-slate-600">Pesanan: "{{ \Illuminate\Support\Str::limit($pesananBelumDiulas->deskripsi, 80) }}"</p>
@@ -152,7 +152,7 @@
                             id="komentar_profil"
                             name="komentar"
                             rows="2"
-                            class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
+                            class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-600/20"
                             placeholder="Tulis ulasan Anda (opsional)..."
                         >{{ old('komentar') }}</textarea>
                         @error('komentar')
@@ -168,7 +168,7 @@
                 </form>
             @elseif (auth('konsumen')->check())
                 <p class="mt-3 text-xs text-slate-500">
-                    Ulasan dapat diberikan setelah Anda memiliki pesanan berstatus selesai pada halaman <a href="{{ route('pesanan.index') }}" class="text-blue-700 hover:underline">Pesanan Saya</a>.
+                    Ulasan dapat diberikan setelah Anda memiliki pesanan berstatus selesai pada halaman <a href="{{ route('pesanan.index') }}" class="text-orange-600 hover:underline">Pesanan Saya</a>.
                 </p>
             @endif
 

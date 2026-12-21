@@ -29,7 +29,7 @@
                             type="text"
                             value="{{ $filter['q'] ?? '' }}"
                             placeholder="Nama tukang atau spesialisasi..."
-                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
+                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-600/20"
                         >
                     </div>
 
@@ -38,7 +38,7 @@
                         <select
                             id="spesialisasi"
                             name="spesialisasi"
-                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
+                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-600/20"
                         >
                             <option value="">Semua Spesialisasi</option>
                             @foreach ($opsiSpesialisasi as $item)
@@ -54,7 +54,7 @@
                         <select
                             id="kota_kecamatan"
                             name="kota_kecamatan"
-                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
+                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-600/20"
                         >
                             <option value="">Semua Lokasi</option>
                             @foreach ($opsiKotaKecamatan as $lokasi)
@@ -76,7 +76,7 @@
                             inputmode="numeric"
                             value="{{ $filter['harga_min'] ?? '' }}"
                             placeholder="Contoh: 100.000"
-                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
+                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-600/20"
                         >
                     </div>
 
@@ -89,7 +89,7 @@
                             inputmode="numeric"
                             value="{{ $filter['harga_max'] ?? '' }}"
                             placeholder="Contoh: 500.000"
-                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
+                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-600/20"
                         >
                     </div>
 
@@ -98,7 +98,7 @@
                         <select
                             id="rating_min"
                             name="rating_min"
-                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
+                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-600/20"
                         >
                             <option value="">Semua Rating</option>
                             @foreach (['4.5' => '4.5+ Bintang', '4' => '4.0+ Bintang', '3' => '3.0+ Bintang', '2' => '2.0+ Bintang', '1' => '1.0+ Bintang'] as $nilai => $label)
@@ -155,7 +155,7 @@
         @else
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
                 @foreach ($daftarTukang as $tukang)
-                    <article class="min-w-0 flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 hover:border-blue-700/40 transition">
+                    <article class="min-w-0 flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 hover:border-orange-300 transition">
                         <div>
                             <div class="flex items-start justify-between gap-2">
                                 <div class="min-w-0">
@@ -163,7 +163,7 @@
                                         {{ $tukang->spesialisasi }}
                                     </span>
                                     <h3 class="mt-2 text-lg font-bold text-slate-900 break-words">
-                                        <a href="{{ route('tukang.show', $tukang) }}" class="hover:text-blue-700 transition">
+                                        <a href="{{ route('tukang.show', $tukang) }}" class="hover:text-orange-600 transition">
                                             {{ $tukang->nama }}
                                         </a>
                                     </h3>

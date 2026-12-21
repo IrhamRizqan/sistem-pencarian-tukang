@@ -48,7 +48,7 @@
                                     </time>
                                 </div>
                                 <h2 class="mt-2 text-lg font-bold text-slate-900">
-                                    <a href="{{ route('tukang.show', $pesanan->tukang_id) }}" class="hover:text-blue-700 transition">
+                                    <a href="{{ route('tukang.show', $pesanan->tukang_id) }}" class="hover:text-orange-600 transition">
                                         {{ $pesanan->tukang?->nama ?? 'Tukang' }}
                                     </a>
                                 </h2>
@@ -107,7 +107,7 @@
                                                 id="komentar_{{ $pesanan->id }}"
                                                 name="komentar"
                                                 rows="2"
-                                                class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
+                                                class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-600/20"
                                                 placeholder="Bagikan pengalaman Anda menggunakan jasa tukang ini..."
                                             >{{ old('komentar') }}</textarea>
                                             @error('komentar')

@@ -50,7 +50,7 @@
                     @if (is_array($element))
                         @foreach ($element as $page => $url)
                             @if ($page == $paginator->currentPage())
-                                <span aria-current="page" class="inline-flex items-center rounded-lg bg-blue-700 px-3 py-2 text-xs font-semibold text-white">
+                                <span aria-current="page" class="inline-flex items-center rounded-lg bg-orange-600 px-3 py-2 text-xs font-semibold text-white">
                                     {{ $page }}
                                 </span>
                             @else

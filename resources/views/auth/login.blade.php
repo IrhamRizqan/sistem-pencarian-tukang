@@ -21,14 +21,14 @@
                     <div class="grid grid-cols-2 gap-3">
                         <label class="cursor-pointer">
                             <input type="radio" name="peran" value="konsumen" class="peer sr-only" {{ $peranLama === 'konsumen' ? 'checked' : '' }}>
-                            <div class="rounded-xl border border-slate-200 p-3 text-center transition peer-checked:border-blue-700 peer-checked:bg-blue-50/70 peer-checked:ring-1 peer-checked:ring-blue-700">
+                            <div class="rounded-xl border border-slate-200 p-3 text-center transition peer-checked:border-orange-600 peer-checked:bg-orange-50/70 peer-checked:ring-1 peer-checked:ring-orange-600">
                                 <span class="block text-sm font-semibold text-slate-900">Konsumen</span>
                                 <span class="block text-xs text-slate-500 mt-0.5">Cari & pesan tukang</span>
                             </div>
                         </label>
                         <label class="cursor-pointer">
                             <input type="radio" name="peran" value="tukang" class="peer sr-only" {{ $peranLama === 'tukang' ? 'checked' : '' }}>
-                            <div class="rounded-xl border border-slate-200 p-3 text-center transition peer-checked:border-blue-700 peer-checked:bg-blue-50/70 peer-checked:ring-1 peer-checked:ring-blue-700">
+                            <div class="rounded-xl border border-slate-200 p-3 text-center transition peer-checked:border-orange-600 peer-checked:bg-orange-50/70 peer-checked:ring-1 peer-checked:ring-orange-600">
                                 <span class="block text-sm font-semibold text-slate-900">Tukang</span>
                                 <span class="block text-xs text-slate-500 mt-0.5">Kelola profil & jasa</span>
                             </div>
@@ -48,7 +48,7 @@
                         value="{{ old('username') }}"
                         required
                         autocomplete="username"
-                        class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 shadow-2xs focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
+                        class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 shadow-2xs focus:border-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-600/20"
                         placeholder="Masukkan username"
                     >
                     @error('username')
@@ -64,7 +64,7 @@
                         type="password"
                         required
                         autocomplete="current-password"
-                        class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 shadow-2xs focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
+                        class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 shadow-2xs focus:border-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-600/20"
                         placeholder="Masukkan password"
                     >
                     @error('password')
@@ -85,9 +85,9 @@
             <div class="mt-6 border-t border-slate-200 pt-5 text-center text-xs text-slate-600 space-y-1.5">
                 <p>Belum punya akun?</p>
                 <div class="flex items-center justify-center gap-4 font-medium">
-                    <a href="{{ route('register.konsumen') }}" class="text-blue-700 hover:underline">Daftar Konsumen</a>
+                    <a href="{{ route('register.konsumen') }}" class="text-orange-600 hover:underline">Daftar Konsumen</a>
                     <span class="text-slate-300">|</span>
-                    <a href="{{ route('register.tukang') }}" class="text-blue-700 hover:underline">Daftar Tukang</a>
+                    <a href="{{ route('register.tukang') }}" class="text-orange-600 hover:underline">Daftar Tukang</a>
                 </div>
             </div>
         </div>

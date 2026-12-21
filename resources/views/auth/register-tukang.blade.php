@@ -32,7 +32,7 @@
                             type="text"
                             value="{{ old('nama') }}"
                             required
-                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
+                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-600/20"
                             placeholder="Contoh: Budi Santoso"
                         >
                         @error('nama')
@@ -48,7 +48,7 @@
                             type="text"
                             value="{{ old('username') }}"
                             required
-                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
+                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-600/20"
                             placeholder="Contoh: budi_listrik"
                         >
                         @error('username')
@@ -64,7 +64,7 @@
                             id="spesialisasi"
                             name="spesialisasi"
                             required
-                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
+                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-600/20"
                         >
                             <option value="">-- Pilih Spesialisasi --</option>
                             @foreach ($daftarSpesialisasi as $item)
@@ -78,7 +78,7 @@
                                 name="spesialisasi_lainnya"
                                 type="text"
                                 value="{{ old('spesialisasi_lainnya', $spesialisasiLainnyaTerpilih ? $spesialisasiLama : '') }}"
-                                class="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
+                                class="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 focus:border-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-600/20"
                                 placeholder="Tulis spesialisasi (otomatis huruf kapital awal)"
                             >
                         </div>
@@ -97,7 +97,7 @@
                             max="70"
                             value="{{ old('pengalaman_tahun') }}"
                             required
-                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
+                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-600/20"
                             placeholder="Contoh: 5"
                         >
                         @error('pengalaman_tahun')
@@ -116,7 +116,7 @@
                             inputmode="numeric"
                             value="{{ old('harga_min') }}"
                             required
-                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
+                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-600/20"
                             placeholder="Contoh: 100.000"
                         >
                         @error('harga_min')
@@ -133,7 +133,7 @@
                             inputmode="numeric"
                             value="{{ old('harga_max') }}"
                             required
-                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
+                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-600/20"
                             placeholder="Contoh: 350.000"
                         >
                         @error('harga_max')
@@ -149,7 +149,7 @@
                             id="kota_kecamatan"
                             name="kota_kecamatan"
                             required
-                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
+                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-600/20"
                         >
                             <option value="">-- Pilih Kota / Kecamatan --</option>
                             @foreach ($daftarKotaKecamatan as $lokasi)
@@ -163,7 +163,7 @@
                                 name="kota_kecamatan_lainnya"
                                 type="text"
                                 value="{{ old('kota_kecamatan_lainnya', $kotaLainnyaTerpilih ? $kotaLama : '') }}"
-                                class="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
+                                class="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 focus:border-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-600/20"
                                 placeholder="Contoh: Kec. Sukun, Kota Malang"
                             >
                         </div>
@@ -180,7 +180,7 @@
                             type="text"
                             value="{{ old('kontak') }}"
                             required
-                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
+                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-600/20"
                             placeholder="0812xxxxxxxx"
                         >
                         @error('kontak')
@@ -196,7 +196,7 @@
                         name="alamat"
                         rows="2"
                         required
-                        class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
+                        class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-600/20"
                         placeholder="Contoh: Jl. Soekarno Hatta No. 14"
                     >{{ old('alamat') }}</textarea>
                     @error('alamat')
@@ -212,7 +212,7 @@
                             name="password"
                             type="password"
                             required
-                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
+                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-600/20"
                             placeholder="Minimal 6 karakter"
                         >
                         @error('password')
@@ -227,7 +227,7 @@
                             name="password_confirmation"
                             type="password"
                             required
-                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-700/20"
+                            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-600/20"
                             placeholder="Ulangi password"
                         >
                     </div>
